@@ -1,0 +1,425 @@
+
+/* =========================
+   JUST FADED - PH TECHNOLOGY
+========================= */
+
+:root {
+    --black: #090909;
+    --dark: #111111;
+    --gold: #c9a45c;
+    --white: #ffffff;
+    --gray: #aaaaaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Roboto', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-bottom: 1px solid #242424;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span,
+.hero h1 span,
+.about h2 span,
+.contact h2 span {
+    color: var(--gold);
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #dddddd;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.header-button {
+    border: 1px solid var(--gold);
+    padding: 13px 23px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.header-button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    overflow: hidden;
+
+    background:
+        linear-gradient(90deg, #090909 5%, rgba(9,9,9,.88) 45%, rgba(9,9,9,.2)),
+        url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.subtitle,
+.section-label {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.02;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 17px 25px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.primary-button:hover {
+    background: white;
+}
+
+.secondary-button {
+    border: 1px solid white;
+}
+
+.secondary-button:hover {
+    background: white;
+    color: black;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 110px 10%;
+    text-align: center;
+    background: #111111;
+}
+
+.about h2,
+.services h2,
+.gallery h2,
+.contact h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 25px;
+}
+
+.about > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: var(--gray);
+    line-height: 1.9;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 110px 10%;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 55px;
+}
+
+.service-card {
+    padding: 45px 25px;
+    border: 1px solid #292929;
+    background: #111111;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-7px);
+}
+
+.service-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.service-card span {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* GALLERY */
+
+.gallery {
+    padding: 110px 10%;
+    text-align: center;
+    background: #111111;
+}
+
+.gallery > p:last-child {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 110px 10%;
+    text-align: center;
+}
+
+.contact > p:not(.section-label) {
+    color: var(--gray);
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #050505;
+    border-top: 1px solid #242424;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    color: #777777;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    .header {
+        padding: 22px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 70px 7%;
+    }
+
+    .header-button {
+        padding: 11px 15px;
+    }
+
+}
+
+
+
+/* GALLERY GRID */
+
+.gallery-description {
+    color: #aaaaaa;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    background: #090909;
+    border: 1px solid #292929;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    border-color: #c9a45c;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item h3 {
+    font-family: 'Oswald', sans-serif;
+    color: #c9a45c;
+    padding: 20px;
+    letter-spacing: 2px;
+}
+
+.gallery-note {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #777;
+}
+
+@media (max-width: 850px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+.whatsapp-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 30px;
+    background: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background: #1da851;
+    transform: translateY(-3px);
+}
+
+
+/* POLISH - BUTTON INTERACTIONS */
+
+.primary-button,
+.secondary-button,
+.header-button,
+.whatsapp-button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.header-button:hover,
+.whatsapp-button:hover {
+    transform: translateY(-3px);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
